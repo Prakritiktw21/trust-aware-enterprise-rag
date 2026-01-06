@@ -2,6 +2,13 @@
 
 A trust-aware Retrieval-Augmented Generation (RAG) system for enterprise documents with built-in safety, verification, and auditability.
 
+## Why this project?
+
+Large Language Models are powerful but unsafe by default for enterprise use due to hallucinations, lack of grounding, and inability to reason about risk.  
+This project explores how RAG can be combined with verification, domain-aware routing, and transparency mechanisms to build safer, more trustworthy AI systems.
+
+I built this project to deeply understand how Retrieval-Augmented Generation works in real systems, how hallucinations can be detected and mitigated, and how to design LLM-based applications that are safe enough for production use in enterprise environments.
+
 ## Features
 - Document-grounded question answering
 - Risk-aware domain classification
