@@ -1,0 +1,7 @@
+streamlit
+transformers
+sentence-transformers
+langchain-community
+pypdf
+faiss-cpu
+torch

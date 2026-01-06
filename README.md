@@ -1,0 +1,42 @@
+# Trust-Aware Enterprise RAG
+
+A trust-aware Retrieval-Augmented Generation (RAG) system for enterprise documents with built-in safety, verification, and auditability.
+
+## Features
+- Document-grounded question answering
+- Risk-aware domain classification
+- Faithfulness (hallucination) detection
+- Human review flags for sensitive domains
+- Source citations for every answer
+- Streamlit-based interactive UI
+
+## Architecture
+1. PDF ingestion and chunking
+2. Vector retrieval with FAISS
+3. Domain risk classification
+4. Answer generation (Flan-T5)
+5. Faithfulness verification via semantic similarity
+6. Logging and explainability
+
+## Example Output
+- Domain classification
+- Risk confidence
+- Faithfulness score
+- Citations
+- Flags for unsafe or uncertain responses
+
+## Tech Stack
+- Python, Streamlit
+- FAISS
+- SentenceTransformers
+- Hugging Face Transformers
+- LangChain
+
+## Usage
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+
+## Disclaimer
+
+This project is intended for educational and research purposes only. It is not a certified system for medical, legal, or regulatory decision-making and should not be used as a substitute for professional judgment. All outputs should be reviewed by qualified humans before being used in high-risk contexts.
