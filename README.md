@@ -32,6 +32,19 @@ I built this project to deeply understand how Retrieval-Augmented Generation wor
 - Citations
 - Flags for unsafe or uncertain responses
 
+## Evaluation & Testing
+The system includes an offline evaluation harness (`evaluate.py`) used to test:
+- In-domain factual queries
+- Out-of-domain queries
+- High-risk domain queries (medical, legal, etc.)
+
+Metrics tracked:
+- Faithfulness score (semantic grounding)
+- Domain classification
+- Safety flags
+
+This ensures that hallucinations, unsafe answers, and unsupported outputs are detected before deployment.
+
 ## Tech Stack
 - Python, Streamlit
 - FAISS
